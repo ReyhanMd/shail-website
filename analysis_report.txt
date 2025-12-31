@@ -1,0 +1,345 @@
+--- DUPLICATE FILES ---
+Hash 8de6d83a:
+  - /Docs/work/scrambler/page.html
+  - /Docs/work/rural-arena/page.html
+  - /Docs/work/zudio-garage/page.html
+  - /Docs/work/flakestake/page.html
+  - /Docs/work/seventy-seven/page.html
+Hash 2586e3ac:
+  - /wait list /projects/page.html
+  - /wait list /legal/privacy-policy/page.html
+  - /wait list /legal/terms-conditions/page.html
+Hash fab91504:
+  - /user pain point guide/work/fargo/page.html
+  - /user pain point guide/work/strida/page.html
+  - /user pain point guide/work/nitro/page.html
+  - /user pain point guide/work/bravo/page.html
+
+--- GRAPH DATA (MERMAID) ---
+graph LR
+    N0["Docs/contact/page.html"]
+    N1["Docs/page.html"]
+    N2["Docs/work/flakestake/page.html"]
+    N3["Docs/work/rural-arena/page.html"]
+    N4["Docs/work/scrambler/page.html"]
+    N5["Docs/work/seventy-seven/page.html"]
+    N6["Docs/work/zudio-garage/page.html"]
+    N7["Home page of shail/about-me/page.html"]
+    N8["Home page of shail/cdn-cgi/l/email-protection/page.html"]
+    N9["Home page of shail/page.html"]
+    N10["Home page of shail/projects/brew-can-co/page.html"]
+    N11["Home page of shail/projects/kernel-house/page.html"]
+    N12["Home page of shail/projects/lemon-drop/page.html"]
+    N13["Home page of shail/projects/peak-performance/page.html"]
+    N14["Home page of shail/projects/savor-magazine/page.html"]
+    N15["Home page of shail/projects/scoop-roll/page.html"]
+    N16["Home page of shail/work/page.html"]
+    N17["index.html"]
+    N18["user pain point guide/cdn-cgi/l/email-protection/page.html"]
+    N19["user pain point guide/page.html"]
+    N20["user pain point guide/work/bravo/page.html"]
+    N21["user pain point guide/work/fargo/page.html"]
+    N22["user pain point guide/work/nitro/page.html"]
+    N23["user pain point guide/work/strida/page.html"]
+    N24["wait list /cdn-cgi/l/email-protection/page.html"]
+    N25["wait list /contact/page.html"]
+    N26["wait list /legal/privacy-policy/page.html"]
+    N27["wait list /legal/terms-conditions/page.html"]
+    N28["wait list /page.html"]
+    N29["wait list /projects/bloom/page.html"]
+    N30["wait list /projects/kin/page.html"]
+    N31["wait list /projects/page.html"]
+    N32["wait list /projects/studio-east/page.html"]
+    N33["wait list /projects/terra/page.html"]
+    N1 -- 17 --> N28
+    E34(["Docs/work/seventy-seven"])
+    N1 -- 1 --> E34
+    E35(["Docs/work/scrambler"])
+    N1 -- 1 --> E35
+    E36(["Docs/work/zudio-garage"])
+    N1 -- 1 --> E36
+    E37(["Docs/work/flakestake"])
+    N1 -- 1 --> E37
+    E38(["Docs/work/rural-arena"])
+    N1 -- 1 --> E38
+    E39(["https://drive.google.com/file/d/1Issw97gs-kreC7QWev66jO6YC2FdF0L0/view?usp=drive_link"])
+    N1 -- 1 --> E39
+    E40(["https://www.instagram.com/"])
+    N1 -- 4 --> E40
+    E41(["https://dribbble.com/"])
+    N1 -- 4 --> E41
+    E42(["https://x.com/MandroDesign"])
+    N1 -- 8 --> E42
+    E43(["BROKEN_LINK: ../mike benedit/page.html"])
+    N1 -- 4 --> E43
+    E44(["BROKEN_LINK: ./contact"])
+    N0 -- 4 --> E44
+    N0 -- 3 --> E40
+    N0 -- 3 --> E41
+    N0 -- 7 --> E42
+    E45(["tel:+1 13945 88734"])
+    N0 -- 4 --> E45
+    E46(["tel:+1 14945 78297"])
+    N0 -- 4 --> E46
+    E47(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#99fdecf4f4e0d9f4f8f0f5b7faf6f4"])
+    N0 -- 1 --> E47
+    E48(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#d5b1a0b8b8ac95b8b4bcb9fbb6bab8"])
+    N0 -- 1 --> E48
+    E49(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#34504159594d7459555d581a575b59"])
+    N0 -- 1 --> E49
+    E50(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#96f2e3fbfbefd6fbf7fffab8f5f9fb"])
+    N0 -- 1 --> E50
+    E51(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#f89c8d959581b895999194d69b9795"])
+    N0 -- 1 --> E51
+    E52(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#dbbfaeb6b6a29bb6bab2b7f5b8b4b6"])
+    N0 -- 1 --> E52
+    E53(["BROKEN_LINK: ./contact#nav"])
+    N0 -- 4 --> E53
+    E54(["https://framer.com/projects/new?duplicate=81PZL0Iks8BJ8lOc23no&via=westhill97"])
+    N0 -- 1 --> E54
+    N28 -- 2 --> N25
+    E55(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#355c5b535a75465054465a5b461b565a58"])
+    N28 -- 1 --> E55
+    E56(["BROKEN_LINK: teL:+359 723 123 456"])
+    N28 -- 2 --> E56
+    E57(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#0960676f66497a6c687a66677a276a6664"])
+    N28 -- 1 --> E57
+    E58(["wait list /projects/kin"])
+    N28 -- 3 --> E58
+    E59(["wait list /projects/bloom"])
+    N28 -- 3 --> E59
+    E60(["wait list /projects/studio-east"])
+    N28 -- 3 --> E60
+    E61(["wait list /projects/terra"])
+    N28 -- 3 --> E61
+    N28 -- 2 --> E43
+    N28 -- 3 --> N26
+    N28 -- 3 --> N27
+    N25 -- 2 --> N25
+    E62(["BROKEN_LINK: ./legal/terms-conditions/page.html"])
+    N25 -- 4 --> E62
+    E63(["BROKEN_LINK: ./legal/privacy-policy/page.html"])
+    N25 -- 4 --> E63
+    E64(["https://wizetemplates.com"])
+    N33 -- 3 --> E64
+    E65(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#e28b8c848da2918783918d8c91cc818d8f"])
+    N33 -- 1 --> E65
+    N33 -- 1 --> E56
+    E66(["BROKEN_LINK: ./kin"])
+    N33 -- 3 --> E66
+    E67(["BROKEN_LINK: ./bloom"])
+    N33 -- 3 --> E67
+    E68(["BROKEN_LINK: ./studio-east"])
+    N33 -- 3 --> E68
+    E69(["BROKEN_LINK: ./terra"])
+    N33 -- 3 --> E69
+    E70(["BROKEN_LINK: ../projects"])
+    N33 -- 1 --> E70
+    E71(["BROKEN_LINK: ../legal/privacy-policy/page.html"])
+    N33 -- 3 --> E71
+    E72(["BROKEN_LINK: ../legal/terms-conditions/page.html"])
+    N33 -- 3 --> E72
+    N29 -- 3 --> E64
+    E73(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#acc5c2cac3ecdfc9cddfc3c2df82cfc3c1"])
+    N29 -- 1 --> E73
+    N29 -- 1 --> E56
+    N29 -- 3 --> E66
+    N29 -- 3 --> E67
+    N29 -- 3 --> E68
+    N29 -- 3 --> E69
+    N29 -- 1 --> E70
+    N29 -- 3 --> E71
+    N29 -- 3 --> E72
+    N32 -- 3 --> E64
+    N32 -- 1 --> E57
+    N32 -- 1 --> E56
+    N32 -- 3 --> E66
+    N32 -- 3 --> E67
+    N32 -- 3 --> E68
+    N32 -- 3 --> E69
+    N32 -- 1 --> E70
+    N32 -- 3 --> E71
+    N32 -- 3 --> E72
+    N30 -- 3 --> E64
+    E74(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#f69f989099b685939785999885d895999b"])
+    N30 -- 1 --> E74
+    N30 -- 1 --> E56
+    N30 -- 3 --> E66
+    N30 -- 3 --> E67
+    N30 -- 3 --> E68
+    N30 -- 3 --> E69
+    N30 -- 1 --> E70
+    N30 -- 3 --> E71
+    N30 -- 3 --> E72
+    E75(["https://www.cloudflare.com/sign-up?utm_source=email_protection"])
+    N24 -- 1 --> E75
+    E76(["https://developers.cloudflare.com/waf/tools/scrape-shield/email-address-obfuscation/"])
+    N24 -- 1 --> E76
+    E77(["https://developers.cloudflare.com/fundamentals/setup/account/create-account/"])
+    N24 -- 1 --> E77
+    E78(["https://www.cloudflare.com/5xx-error-landing"])
+    N24 -- 1 --> E78
+    N9 -- 5 --> N7
+    N9 -- 5 --> N19
+    E79(["BROKEN_LINK: ../graviolo/page.html"])
+    N9 -- 5 --> E79
+    N9 -- 2 --> N28
+    E80(["https://framer.com"])
+    N9 -- 2 --> E80
+    E81(["Home page of shail/projects/brew-can-co"])
+    N9 -- 2 --> E81
+    E82(["Home page of shail/projects/lemon-drop"])
+    N9 -- 2 --> E82
+    E83(["Home page of shail/projects/kernel-house"])
+    N9 -- 2 --> E83
+    E84(["Home page of shail/projects/scoop-roll"])
+    N9 -- 2 --> E84
+    E85(["Home page of shail/projects/peak-performance"])
+    N9 -- 2 --> E85
+    E86(["Home page of shail/projects/savor-magazine"])
+    N9 -- 2 --> E86
+    E87(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#6c1b090e08091f050b020e15000d160d1e2c0b010d0500420f0301"])
+    N9 -- 1 --> E87
+    E88(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#384f5d5a5c5d4b515f565a41545942594a785f55595154165b5755"])
+    N9 -- 1 --> E88
+    E89(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#bacddfd8dedfc9d3ddd4d8c3d6dbc0dbc8faddd7dbd3d694d9d5d7"])
+    N9 -- 1 --> E89
+    E90(["https://framer.link/9oOOSJe"])
+    N9 -- 1 --> E90
+    E91(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#214c484a44614c484a4443444f4f44550f45445248464f"])
+    N9 -- 1 --> E91
+    E92(["https://instagram.con"])
+    N9 -- 3 --> E92
+    E93(["https://x.com"])
+    N9 -- 3 --> E93
+    E94(["https://linkedin.com"])
+    N9 -- 3 --> E94
+    E95(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#197470727c597470727c7b7c77777c6d377d7c6a707e77"])
+    N9 -- 1 --> E95
+    E96(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#e38e8a8886a38e8a888681868d8d8697cd8786908a848d"])
+    N9 -- 1 --> E96
+    E97(["BROKEN_LINK: ../about-me/page.html"])
+    N13 -- 5 --> E97
+    E98(["BROKEN_LINK: ../work"])
+    N13 -- 5 --> E98
+    E99(["BROKEN_LINK: ../about-me"])
+    N13 -- 5 --> E99
+    N13 -- 1 --> E80
+    E100(["BROKEN_LINK: ./brew-can-co"])
+    N13 -- 1 --> E100
+    E101(["BROKEN_LINK: ./lemon-drop"])
+    N13 -- 1 --> E101
+    E102(["BROKEN_LINK: ./kernel-house"])
+    N13 -- 1 --> E102
+    N14 -- 5 --> E97
+    N14 -- 5 --> E98
+    N14 -- 5 --> E99
+    N14 -- 1 --> E80
+    N14 -- 1 --> E100
+    N14 -- 1 --> E101
+    N14 -- 1 --> E102
+    N12 -- 5 --> E97
+    N12 -- 5 --> E98
+    N12 -- 5 --> E99
+    N12 -- 1 --> E80
+    N12 -- 1 --> E100
+    N12 -- 1 --> E102
+    E103(["BROKEN_LINK: ./scoop-roll"])
+    N12 -- 1 --> E103
+    N10 -- 5 --> E97
+    N10 -- 5 --> E98
+    N10 -- 5 --> E99
+    N10 -- 1 --> E80
+    N10 -- 1 --> E101
+    N10 -- 1 --> E102
+    N10 -- 1 --> E103
+    N15 -- 5 --> E97
+    N15 -- 5 --> E98
+    N15 -- 5 --> E99
+    N15 -- 1 --> E80
+    N15 -- 1 --> E100
+    N15 -- 1 --> E101
+    N15 -- 1 --> E102
+    N11 -- 5 --> E97
+    N11 -- 5 --> E98
+    N11 -- 5 --> E99
+    N11 -- 1 --> E80
+    N11 -- 1 --> E100
+    N11 -- 1 --> E101
+    N11 -- 1 --> E103
+    E104(["Home page of shail/about-me"])
+    N7 -- 5 --> E104
+    E105(["BROKEN_LINK: ./work"])
+    N7 -- 5 --> E105
+    E106(["BROKEN_LINK: ./about-me"])
+    N7 -- 5 --> E106
+    E107(["BROKEN_LINK: ./about-me#start-a-project"])
+    N7 -- 2 --> E107
+    N7 -- 2 --> E80
+    E108(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#ed9a888f89889e848a838f94818c978c9fad8a808c8481c38e8280"])
+    N7 -- 1 --> E108
+    E109(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#9deaf8fff9f8eef4faf3ffe4f1fce7fcefddfaf0fcf4f1b3fef2f0"])
+    N7 -- 1 --> E109
+    E110(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#2156444345445248464f43584d405b405361464c40484d0f424e4c"])
+    N7 -- 1 --> E110
+    N16 -- 5 --> N9
+    N16 -- 5 --> N16
+    N16 -- 5 --> N7
+    E111(["BROKEN_LINK: ./work#start-a-project"])
+    N16 -- 2 --> E111
+    N16 -- 1 --> E80
+    E112(["BROKEN_LINK: ./projects/brew-can-co"])
+    N16 -- 2 --> E112
+    E113(["BROKEN_LINK: ./projects/lemon-drop"])
+    N16 -- 2 --> E113
+    E114(["BROKEN_LINK: ./projects/kernel-house"])
+    N16 -- 2 --> E114
+    E115(["BROKEN_LINK: ./projects/scoop-roll"])
+    N16 -- 2 --> E115
+    E116(["BROKEN_LINK: ./projects/peak-performance"])
+    N16 -- 2 --> E116
+    E117(["BROKEN_LINK: ./projects/savor-magazine"])
+    N16 -- 2 --> E117
+    E118(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#760113141213051f1118140f1a170c170436111b171f1a5815191b"])
+    N16 -- 1 --> E118
+    E119(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#324557505657415b555c504b5e5348534072555f535b5e1c515d5f"])
+    N16 -- 1 --> E119
+    E120(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#e097858284859389878e82998c819a8192a0878d81898cce838f8d"])
+    N16 -- 1 --> E120
+    N8 -- 1 --> E75
+    N8 -- 1 --> E76
+    N8 -- 1 --> E77
+    N8 -- 1 --> E78
+    N19 -- 3 --> E43
+    E121(["https://dub.sh/cello"])
+    N19 -- 1 --> E121
+    E122(["https://framer.link/qEiQNFa"])
+    N19 -- 1 --> E122
+    E123(["https://stfn.lemonsqueezy.com/buy/6a3875eb-f614-4485-a256-49d0247956e4"])
+    N19 -- 8 --> E123
+    N19 -- 1 --> N19
+    E124(["user pain point guide/work/strida"])
+    N19 -- 3 --> E124
+    E125(["user pain point guide/work/bravo"])
+    N19 -- 3 --> E125
+    E126(["user pain point guide/work/nitro"])
+    N19 -- 3 --> E126
+    E127(["user pain point guide/work/fargo"])
+    N19 -- 3 --> E127
+    E128(["https://www.instagram.com/stfnco/"])
+    N19 -- 1 --> E128
+    E129(["https://www.linkedin.com/in/nickstepuk/"])
+    N19 -- 1 --> E129
+    E130(["https://x.com/stfnco"])
+    N19 -- 4 --> E130
+    E131(["MISSING_ABSOLUTE: /cdn-cgi/l/email-protection#1a70756873695a727b74607534797577"])
+    N19 -- 1 --> E131
+    E132(["https://hello@stfn.co"])
+    N19 -- 6 --> E132
+    N19 -- 3 --> E94
+    E133(["https://instagram.com/stfnco"])
+    N19 -- 3 --> E133
+    N18 -- 1 --> E75
+    N18 -- 1 --> E76
+    N18 -- 1 --> E77
+    N18 -- 1 --> E78
